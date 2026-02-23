@@ -1,0 +1,1 @@
+Codes written for practicing Node.js with the lecture "Node.Js 활용하기" by Egoing Lee. You can see original videos in [here](https://www.inflearn.com/course/node-js-%ED%99%9C%EC%9A%A9). Codes are originally written from 2020-08-01 to 2020-08-02. Archived at 2026-02-23.
